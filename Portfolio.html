@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>GP Creatives Portfolio</title>
+  <style>
+    /* ===== General Styles ===== */
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      line-height: 1.6;
+      background: #f4f4f4;
+      color: #333;
+    }
+    h2 {
+      text-align: center;
+      margin-bottom: 20px;
+      color: #0B3D91; /* Royal Blue */
+    }
+    section {
+      padding: 40px;
+      max-width: 1000px;
+      margin: auto;
+      background: white;
+      margin-top: 20px;
+      border-radius: 10px;
+      box-shadow: 0px 4px 8px rgba(0,0,0,0.1);
+      animation: fadeIn 1s ease-in-out;
+    }
+    @keyframes fadeIn {
+      from {opacity: 0; transform: translateY(20px);}
+      to {opacity: 1; transform: translateY(0);}
+    }
+
+    /* ===== Hero Section ===== */
+    .hero {
+      background: linear-gradient(135deg, #0B3D91, #FFD700);
+      color: white;
+      text-align: center;
+      padding: 100px 20px;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+    }
+    .hero h1 {
+      font-size: 3em;
+      margin: 0;
+    }
+    .hero p {
+      font-size: 1.2em;
+      margin-top: 15px;
+    }
+    .scroll-down {
+      margin-top: 40px;
+      font-size: 18px;
+      animation: bounce 1.5s infinite;
+    }
+    @keyframes bounce {
+      0%, 20%, 50%, 80%, 100% {transform: translateY(0);}
+      40% {transform: translateY(-10px);}
+      60% {transform: translateY(-5px);}
+    }
+
+    /* ===== Header ===== */
+    header {
+      background: #0B3D91; /* Royal Blue */
+      color: #fff;
+      padding: 20px;
+      text-align: center;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+    }
+    header div {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+    }
+    header img {
+      height: 60px;
+    }
+    header h1 {
+      color: #FFD700; /* Golden Yellow */
+      margin: 0;
+    }
+    nav {
+      margin-top: 10px;
+    }
+    nav a {
+      color: #FFD700;
+      text-decoration: none;
+      margin: 0 12px;
+      font-weight: bold;
+      transition: color 0.3s;
+    }
+    nav a:hover {
+      color: white;
+    }
+
+    /* ===== Services ===== */
+    .services {
+      display: flex;
+      justify-content: space-around;
+      flex-wrap: wrap;
+    }
+    .service {
+      background: #f9f9f9;
+      padding: 20px;
+      margin: 10px;
+      width: 280px;
+      text-align: center;
+      border-radius: 8px;
+      box-shadow: 0px 3px 6px rgba(0,0,0,0.1);
+      transition: transform 0.3s;
+    }
+    .service:hover {
+      transform: translateY(-5px);
+    }
+
+    /* ===== Portfolio Gallery ===== */
+    .portfolio-gallery {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 15px;
+    }
+    .portfolio-gallery img {
+      width: 100%;
+      border-radius: 8px;
+      box-shadow: 0px 3px 6px rgba(0,0,0,0.2);
+      transition: transform 0.3s;
+    }
+    .portfolio-gallery img:hover {
+      transform: scale(1.05);
+    }
+
+    /* ===== Contact ===== */
+    #contact p {
+      text-align: center;
+      font-size: 18px;
+    }
+    #contact a {
+      color: #0B3D91;
+      font-weight: bold;
+      text-decoration: none;
+    }
+    form {
+      max-width: 500px;
+      margin: 20px auto;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+    form input, form textarea {
+      padding: 10px;
+      border: 1px solid #ccc;
+      border-radius: 6px;
+      font-size: 16px;
+    }
+    form button {
+      background: #0B3D91;
+      color: white;
+      border: none;
+      padding: 10px;
+      border-radius: 6px;
+      cursor: pointer;
+      font-weight: bold;
+    }
+    form button:hover {
+      background: #FFD700;
+      color: #0B3D91;
+    }
+
+    /* ===== Footer ===== */
+    footer {
+      text-align: center;
+      padding: 20px;
+      background: #0B3D91;
+      color: white;
+      margin-top: 30px;
+    }
+
+    /* ===== Back to Top Button ===== */
+    #backToTop {
+      display: none;
+      position: fixed;
+      bottom: 20px;
+      right: 20px;
+      background: #FFD700;
+      color: #0B3D91;
+      border: none;
+      padding: 10px 15px;
+      border-radius: 50%;
+      font-size: 18px;
+      cursor: pointer;
+      box-shadow: 0px 3px 6px rgba(0,0,0,0.3);
+    }
+    #backToTop:hover {
+      background: #0B3D91;
+      color: white;
+    }
+  </style>
+
+  <!-- ===== Google Analytics (Your ID Added) ===== -->
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-KERJML35HJ"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+
+    gtag('config', 'G-KERJML35HJ');
+  </script>
+
+</head>
+<body>
+
+  <!-- ===== Hero Section ===== -->
+  <section class="hero">
+    <h1>TURNING IDEAS TO REALITY</h1>
+    <p>Welcome to GP Creatives — Where Imagination Meets Execution.</p>
+    <div class="scroll-down">↓ Scroll Down</div>
+  </section>
+
+  <!-- ===== Header ===== -->
+  <header>
+    <div>
+      <img src="GP LOGO.jpg" alt="GP Creatives Logo">
+      <h1>GP CREATIVES</h1>
+    </div>
+    <p>Graphic Designer | Web Developer | Creative Mind</p>
+    <nav>
+      <a href="#about">About</a>
+      <a href="#services">Services</a>
+      <a href="#portfolio">Portfolio</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <!-- ===== About ===== -->
+  <section id="about">
+    <h2>About Me</h2>
+    <p>Hello! I'm <strong>GP CREATIVES</strong>, a passionate creative specializing in
+       <em>graphic design, branding, music, and web development</em>. 
+       I love turning ideas into bold and captivating visuals & experiences. 
+       My goal is to help brands and people express themselves in unique ways.</p>
+  </section>
+
+  <!-- ===== Services ===== -->
+  <section id="services">
+    <h2>My Services</h2>
+    <div class="services">
+      <div class="service">
+        <h3>Graphic Design</h3>
+        <p>Logos, flyers, posters, social media content that stand out.</p>
+      </div>
+      <div class="service">
+        <h3>Web Development</h3>
+        <p>Simple, modern websites to showcase businesses & portfolios.</p>
+      </div>
+      <div class="service">
+        <h3>Branding</h3>
+        <p>Helping you craft a unique identity for your business or personal brand.</p>
+      </div>
+      <div class="service">
+        <h3>Music & DJ</h3>
+        <p>Live performance, DJ services, and creative sound experience.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Portfolio ===== -->
+  <section id="portfolio">
+    <h2>My Work</h2>
+    <div class="portfolio-gallery">
+      <img src="GP PORT 026.jpg" alt="Work 1">
+      <img src="GP PORT 025.jpg" alt="Work 2">
+      <img src="GP PORT 028.jpg" alt="Work 3">
+      <img src="GP PORT 029.jpg" alt="Work 4">
+    </div>
+  </section>
+
+  <!-- ===== Contact ===== -->
+  <section id="contact">
+    <h2>Contact Me</h2>
+    <p>Email: <a href="mailto:gpcreativesworld@gmail.com">gpcreativesworld@gmail.com</a></p>
+    <p>Phone: +234 808 171 4293</p>
+    <form action="https://formspree.io/f/mqaypedk" method="POST">
+      <input type="text" name="name" placeholder="Your Name" required>
+      <input type="email" name="_replyto" placeholder="Your Email" required>
+      <textarea name="message" placeholder="Your Message" required></textarea>
+      <button type="submit">Send</button>
+    </form>
+  </section>
+
+  <!-- ===== Footer ===== -->
+  <footer>
+    <p>&copy; 2025 GP CREATIVES | All Rights Reserved</p>
+  </footer>
+
+  <!-- ===== Back to Top Button ===== -->
+  <button id="backToTop">↑</button>
+
+  <script>
+    // Back to Top functionality
+    const backToTop = document.getElementById("backToTop");
+    window.onscroll = function() {
+      if (document.body.scrollTop > 200 || document.documentElement.scrollTop > 200) {
+        backToTop.style.display = "block";
+      } else {
+        backToTop.style.display = "none";
+      }
+    };
+    backToTop.addEventListener("click", function() {
+      window.scrollTo({top: 0, behavior: 'smooth'});
+    });
+  </script>
+
+</body>
+</html>
